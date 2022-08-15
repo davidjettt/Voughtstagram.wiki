@@ -1,7 +1,7 @@
 ## Server
-* user can create server
+* authenticated users can create servers
 * server owner can edit the server
-* server owner delete the server
+* server owner can delete the server
 * all users can view the available servers
 
 ## Channels within servers

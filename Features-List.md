@@ -8,7 +8,7 @@
 * server owner can create a channel
 * server owner can edit the channel
 * server owner can delete the channel
-* all users in the server can view the available channels
+* all users in the server can view the available channels within a server
 
 ## Live Chat
 

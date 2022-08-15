@@ -1,1 +1,15 @@
-placeholder
+## Server
+* -user can create server
+* -server owner can edit the server
+* -server owner delete the server
+* -all users can view the available servers
+
+## Channels within servers
+* -server owner can create a channel
+* -server owner can edit the channel
+* -server owner can delete the channel
+* -all users in the server can view the available channels
+
+## Live Chat
+
+## Direct Messaging via private servers

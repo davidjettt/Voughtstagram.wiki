@@ -131,7 +131,7 @@
 ### Follow a user
 
 * As a logged in user, I want to follow other users.
-  * When I'm on another user's `/profiles/id` page:
+  * When I'm on another user's `/profiles/:id` page:
       * I want to be able to be follow a user's profile
 
 ### Viewing followers

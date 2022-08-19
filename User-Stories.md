@@ -125,6 +125,10 @@
   * When I'm on the `/ or /post/:id` page:
     * I can click the "like" button to remove my like.
 
+### **Future implementation:
+* Likes on comments
+ * When I click the like button on comment I am able to like and unlike the comment itself
+
 <br></br>
 # Followers and feed
 

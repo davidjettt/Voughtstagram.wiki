@@ -158,5 +158,5 @@
 ### Feed
 * As a logged in user, I want to be able to see what the users that I have followed have posted
    * when I am on my `/feed` page:
-    * I can view the posts from other users that I have followed
+     * I can view the posts from other users that I have followed
 

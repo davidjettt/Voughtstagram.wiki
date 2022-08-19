@@ -49,7 +49,7 @@
 
 ### View Image
 * As a logged in user, I want to be able to view all the images that I have posted.
-  * When I'm on the `/posts` page:
+  * When I'm on the `/profile/:id` page:
     * I can view all of the images that I have posted.
       * So that I can see all of my posts in one place.
 

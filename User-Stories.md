@@ -77,7 +77,7 @@
 ### Create Comments
 
 * As a logged in user, I want to be able to comment on a post.
-  * When I'm on the `/feed or /posts/:id` page:
+  * When I'm on the `/ or /posts/:id` page:
     * I can create a comment on an image.
       * So that I can communicate with the users that posted the image.
 
@@ -108,7 +108,7 @@
 ### Like an image
 
 * As a logged in user, I want to be able to like a image.
-  * When I'm on the `/feed or /posts/:id` page:
+  * When I'm on the `/ or /posts/:id` page:
     * I can like an image.
       * So that I can show that I liked the post.
 
@@ -122,7 +122,7 @@
 ### Deleting like
 
 * As a logged in user, I want to be able to delete my like by clicking the "Like" button a second time.
-  * When I'm on the `/feed or /post/:id` page:
+  * When I'm on the `/ or /post/:id` page:
     * I can click the "like" button to remove my like.
 
 <br></br>
@@ -140,16 +140,16 @@
   * When I'm on a user's `/profiles/:id` page:
     * I can click the "Follow" button again to unfollow.
 
-### Viewing users that I follow
+### Viewing users that follow a profile
 
-* As a logged in user, I want to be able to view all of the people that I follow.
+* As a logged in user, I want to be able to view all of the people that the profile is following.
   * When I'm on the `/profiles/:id/followed` page:
     * I can view all of the users that I follow
       * So that I can see who I follow. 
 
-### Viewing my followers
+### Viewing all the followers of a profile
 
-* As a logged in user, I want to be able to view all of the people that are following me.
+* As a logged in user, I want to be able to view all of the people that are following a certain profile.
   * When I'm on the `/profiles/:id/followers` page:
     * I can view all of the users that follow my profile
       * So that I can see the users that follow me. 
@@ -157,6 +157,6 @@
 
 ### Feed
 * As a logged in user, I want to be able to see what the users that I have followed have posted
-   * when I am on my `/feed` page:
+   * when I am on my `/` page:
      * I can view the posts from other users that I have followed
 

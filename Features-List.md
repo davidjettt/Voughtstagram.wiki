@@ -17,5 +17,5 @@
 
 ## Following & photo feed
 * users are able to follow other users
-* users can unfollow a any user
+* users can unfollow any user
 * users can view posts made by the people they follow in a feed

@@ -8,6 +8,7 @@
 * authenticated users can like an image
 * a user can "unlike" an image by removing their like
 * all users can view the amount of likes on a post
+* all users can add likes to comments on a post
 
 ## Commenting on images
 * authenticated users can create comments on an image

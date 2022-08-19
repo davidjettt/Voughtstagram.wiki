@@ -1,3 +1,3 @@
 
-![discord-clone](https://user-images.githubusercontent.com/94085979/184735028-17019a1a-a9cf-4d4f-8406-7981f154b034.png)
+![instagram-clone-db-schema](https://user-images.githubusercontent.com/102331121/185648889-054fa935-3732-4e54-84f4-6dd64d872f52.png)
 

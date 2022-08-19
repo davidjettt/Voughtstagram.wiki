@@ -98,7 +98,7 @@
 ### Deleting Comments
 
 * As the owner of the comments, I want to be able to delete my comment by clicking a Delete button associated with the comment.
-  * When I'm on the `/posts/:id/ pages:
+  * When I'm on the `/posts/:id/` pages:
     * I can click "Delete" to permanently delete a comment.
       
 

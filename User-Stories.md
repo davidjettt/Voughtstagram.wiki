@@ -38,117 +38,117 @@
 
 
 <br></br>
-# Servers
+# Image
 
-### Create Server
+### Post Image
 
-* As a logged in user, I want to be able to create a new server.
-  * When I'm on the `/new-server` page:
-    * I can create a new server and provide a name.
-      * So that I can communicate with my friends.
+* As a logged in user, I want to be able to post images.
+  * When I'm on the `/new-post` page:
+    * I can post an image and provide the necessary details.
+      * So that I can share my life with others.
 
-### Viewing Server
+### View Image
+* As a logged in user, I want to be able to view all the images that I have posted.
+  * When I'm on the `/posts` page:
+    * I can view all of the images that I have posted.
+      * So that I can see all of my posts in one place.
 
-* As a logged in user, I want to be able to view all servers that I have joined.
-  * When I'm on the `/servers` page:
-    * I can view all of the servers that I belong to.
-      * So that I can interact with people that are in the same server.
+* As a logged in user, I want to be able to view a specific post and its details .
+  * When I'm on the `/posts/:id` page:
+    * I can view the content of the post, as well as the associated comments and likes.
+      * So that I can see what my post looks like to others.
 
-* As a logged in user, I want to be able to view a specific server and its associated channels.
-  * When I'm on the `/servers/:id` page:
-    * I can view the content of the server, as well as the associated channels and messages.
-      * So that I can interact with people that are in the same server.
+### Updating Image
 
-### Updating Servers
-
-* As the owner of the server, I want to be able to edit the name of my server by clicking an Edit button associated with the server anywhere that server appears.
-  * When I'm on the `/servers` or `/servers/:id` pages:
-    * I can click "Edit" to change my server's name.
+* As the owner of the image, I want to be able to edit the details of my image an Edit button associated with the image anywhere that the image appears.
+  * When I'm on the `/posts/:id` page:
+    * I can click "Edit" to change my image information.
       
-### Deleting Servers
+### Deleting Image
 
-* As a logged in user, I want to be able to delete my server by clicking a Delete button associated with the server.
-  * When I'm on the `/servers` or `/server/:id` pages:
-    * I can click "Delete" to permanently delete a server and all of its associated channels and messages.
-      
-
-<br></br>
-# Channels
-
-### Create channels
-
-* As a logged in user, I want to be able to create a new channel.
-  * When I'm on the `/servers/:id/channels` page:
-    * I can create a new channel and provide a name.
-      * So that I can communicate with my friends.
-
-### Viewing channels
-
-* As a logged in user, I want to be able to view all channels.
-  * When I'm on the `/servers/:id/channels` page:
-    * I can view all of the channels.
-      * So that I can interact with people that are in the same server.
-
-* As a logged in user, I want to be able to view the channels.
-  * When I'm on the `/servers/:id/channels` page:
-    * I can view the messages inside the channels.
-      * So that I can interact with people that are in the same channels.
-
-### Updating Channels
-
-* As the owner of the server, I want to be able to edit the name of my channel by clicking an Edit button associated with the channel anywhere that server appears.
-  * When I'm on the `/servers/:id/channels` pages:
-    * I can click "Edit" to change my server's name.
-      
-### Deleting Channels
-
-* As the owner of the server, I want to be able to delete channels by clicking a Delete button associated with the channel.
-  * When I'm on the `/servers/:id/channels` pages:
-    * I can click "Delete" to permanently delete a channel and all of its associated messages.
+* As a logged in user, I want to be able to delete my image by clicking a Delete button associated with the image.
+  * When I'm on the `/posts/:id` pages:
+    * I can click "Delete" to permanently delete an image and all of its associated comments and likes.
       
 
 <br></br>
-# Live Chat 
+# Comments
 
-### Start a live chat
+### Create Comments
 
-* As a logged in user, I want to live chat with other users.
-  * When I'm on the `/servers/:id/channels/:id` page:
-    * I can send messages.
-      * So that I can communicate with my friends.
+* As a logged in user, I want to be able to comment on a post.
+  * When I'm on the `/feed or /posts/:id` page:
+    * I can create a comment on an image.
+      * So that I can communicate with the users that posted the image.
 
-### Viewing chat messages
+### Viewing Comments
 
-* As a logged in user, I want to be able to view all messages in the particular channel.
-  * When I'm on the `/servers/:id/channels/:id` page:
-    * I can view all of the messages in that particular channel.
-      * So that I can see what others are saying.
+* As a logged in user, I want to be able to view all the comments on an image.
+  * When I'm on the `/posts/:id/` page:
+    * I can view all of the comments.
+      * So that I can interact with people that are commenting on the same image.
+
+
+### Updating Comments
+
+* As the owner of the comments, I want to be able to edit my comment by clicking an Edit button associated with the comment anywhere that the comment appears.
+  * When I'm on the `/posts/:id/` pages:
+    * I can click "Edit" to update my comment.
       
-### Deleting messages
+### Deleting Comments
 
-* As a logged in user, I want to be able to delete messages by clicking a Delete button associated with the chat.
-  * When I'm on the `/servers/:id/channels/:id` page:
-    * I can click "Delete" to permanently delete a message.
+* As the owner of the comments, I want to be able to delete my comment by clicking a Delete button associated with the comment.
+  * When I'm on the `/posts/:id/ pages:
+    * I can click "Delete" to permanently delete a comment.
+      
 
 <br></br>
-# Direct Messaging 
+# Likes 
 
-### Send a direct message
+### Like an image
 
-* As a logged in user, I want to send a private direct message to other users.
-  * When I'm on the `/servers/private/:id` page:
-      * I want to be able to be able to search for a username and send them a direct message
+* As a logged in user, I want to be able to like a image.
+  * When I'm on the `/feed or /posts/:id` page:
+    * I can like an image.
+      * So that I can show that I liked the post.
 
-### Viewing direct messages
+### Viewing likes
 
-* As a logged in user, I want to be able to view all my direct messages in one location.
-  * When I'm on the `/servers/private/:id` page:
-    * I can view all of the messages between me and the invited user.
-      * So that I can continue conversation. 
+* As a logged in user, I want to be able to view all likes on a particular image.
+  * When I'm on the `/feed or /posts/:id` page:
+    * I can view all of the likes.
+      * So that I can see how popular the post is.
       
-### Deleting direct messages
+### Deleting like
 
-* As a logged in user, I want to be able to delete direct messages that I have sent by clicking a Delete button associated with the direct message.
-  * When I'm on the `/servers/private/:id` page:
-    * I can click "Delete" to permanently delete a direct message.
+* As a logged in user, I want to be able to delete my like by clicking the "Like" button a second time.
+  * When I'm on the `/feed or /post/:id` page:
+    * I can click the "like" button to remove my like.
+
+<br></br>
+# Followers and feed
+
+### Follow a user
+
+* As a logged in user, I want to follow other users.
+  * When I'm on another user's `/profiles/id` page:
+      * I want to be able to be follow a user's profile
+
+### Viewing followers
+
+* As a logged in user, I want to be able to view all of the people that I follow.
+  * When I'm on the `/profiles/:id/followers` page:
+    * I can view all of the users that I follow
+      * So that I can see who I follow. 
+      
+### Deleting a follow
+
+* As a logged in user, I want to be able to unfollow a user by clicking the "Follow" button a second time.
+  * When I'm on a user's `/profiles/:id` page:
+    * I can click the "Follow" button again to unfollow.
+
+### Feed
+* As a logged in user, I want to be able to see what the users that I have followed have posted
+   * when I am on my `/feed` page:
+    * I can view the posts from other users that I have followed
 

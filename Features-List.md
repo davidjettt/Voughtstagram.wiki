@@ -1,23 +1,21 @@
-## Server
-* authenticated users can create servers
-* server owner can edit the server information
-* server owner can delete the server
-* all users can view the available servers
+## Images
+* authenticated users can post images
+* account owner can edit the image information
+* account owner can delete the images
+* users can view all of the images that they have posted
 
-## Channels within servers
-* server owner can create a channel
-* server owner can edit the channel information
-* server owner can delete the channel
-* all users in the server can view the available channels within a server
+## Likes
+* authenticated users can like an image
+* a user can "unlike" an image by removing their like
+* all users can view the amount of likes on a post
 
-## Live Chat
-* user can create messages as live chat for other users to see
-* users can edit their own messages
-* users can delete their own messages
-* users can view messages posted by other users
+## Commenting on images
+* authenticated users can create comments on an image
+* users can edit their own comments
+* users can delete their own comments
+* users can view comments posted by other users
 
-## Direct Messaging via private servers
-* users are able to send private messages to other users
-* users can edit their own private messages that they sent
-* users can delete their own private messages that they sent
-* users can view private messages that have been sent by other users
+## Following & photo feed
+* users are able to follow other users
+* users can unfollow a any user
+* users can view posts made by the people they follow in a feed

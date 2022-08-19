@@ -1,4 +1,4 @@
-## Users
+# Users
 
 ### Sign Up
 
@@ -37,7 +37,8 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Servers
+<br></br>
+# Servers
 
 ### Create Server
 
@@ -71,7 +72,8 @@
     * I can click "Delete" to permanently delete a server and all of its associated channels and messages.
       
 
-## Channels
+<br></br>
+# Channels
 
 ### Create channels
 
@@ -105,7 +107,8 @@
     * I can click "Delete" to permanently delete a channel and all of its associated messages.
       
 
-## Live Chat 
+<br></br>
+# Live Chat 
 
 ### Start a live chat
 
@@ -127,7 +130,8 @@
   * When I'm on the `/servers/:id/channels/:id` page:
     * I can click "Delete" to permanently delete a message.
 
-## Direct Messaging 
+<br></br>
+# Direct Messaging 
 
 ### Send a direct message
 

@@ -43,13 +43,13 @@
 ### Post Image
 
 * As a logged in user, I want to be able to post images.
-  * When I'm on the `/new-post` page:
+  * When I'm on the `/feed or /myfeed` page:
     * I can post an image and provide the necessary details.
       * So that I can share my life with others.
 
 ### View Image
 * As a logged in user, I want to be able to view all the images that I have posted.
-  * When I'm on the `/profile/:id` page:
+  * When I'm on the `/users/:id` page:
     * I can view all of the images that I have posted.
       * So that I can see all of my posts in one place.
 

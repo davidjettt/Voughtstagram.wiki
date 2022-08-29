@@ -135,32 +135,32 @@
 ### Follow a user
 
 * As a logged in user, I want to follow other users.
-  * When I'm on another user's `/profiles/:id` page:
+  * When I'm on another user's `/users/:id` page:
       * I want to be able to be follow a user's profile
 
 ### Deleting a follow
 
 * As a logged in user, I want to be able to unfollow a user by clicking the "Follow" button a second time.
-  * When I'm on a user's `/profiles/:id` page:
+  * When I'm on a user's `/users/:id` page:
     * I can click the "Follow" button again to unfollow.
 
 ### Viewing users that follow a profile
 
 * As a logged in user, I want to be able to view all of the people that the profile is following.
-  * When I'm on the `/profiles/:id/followed` page:
+  * When I'm on the `/users/:id/followed` page:
     * I can view all of the users that I follow
       * So that I can see who I follow. 
 
 ### Viewing all the followers of a profile
 
 * As a logged in user, I want to be able to view all of the people that are following a certain profile.
-  * When I'm on the `/profiles/:id/followers` page:
+  * When I'm on the `/users/:id/followers` page:
     * I can view all of the users that follow my profile
       * So that I can see the users that follow me. 
 
 
 ### Feed
 * As a logged in user, I want to be able to see what the users that I have followed have posted
-   * when I am on my `/` page:
+   * when I am on my `/feed or /myfeed` page:
      * I can view the posts from other users that I have followed
 

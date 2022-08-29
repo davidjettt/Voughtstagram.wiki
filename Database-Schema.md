@@ -1,4 +1,5 @@
 
-![instagram-clone-db-schema-2](https://user-images.githubusercontent.com/102331121/185662643-e1b1bfe8-66be-4850-ad42-68173737a872.png)
+
+![voughtstagram-db-schema](https://user-images.githubusercontent.com/102331121/187130331-17a0001d-a717-4f39-a511-baa5ec35330a.png)
 
 

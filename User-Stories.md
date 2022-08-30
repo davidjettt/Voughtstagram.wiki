@@ -33,7 +33,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a splashpage.
       * So that I can easily log out to keep my information secure.
 
 
@@ -60,7 +60,7 @@
 
 ### Updating Image
 
-* As the owner of the image, I want to be able to edit the details of my image an Edit button associated with the image anywhere that the image appears.
+* As the owner of the image, I want to be able to edit the details of my image using an Edit button associated with the image anywhere that the image appears.
   * When I'm on the `/posts/:id` page:
     * I can click "Edit" to change my image information.
       
